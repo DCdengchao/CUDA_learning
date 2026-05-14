@@ -1,23 +1,27 @@
-# build outputs
+# compiled executable files
+cdim
+cindex
+ex
+gl
+hello
+inall
+mem
+nethelloworld
+pinmem
+readseg
+sumArray
+suma0
+
+# output directory
+output/
+
+# common compiled files
 *.o
 *.out
 *.exe
 *.so
 *.a
 
-# CUDA compiled binaries
-CUDA/cdim
-CUDA/cindex
-CUDA/ex
-CUDA/gl
-CUDA/hello
-CUDA/inall
-CUDA/mem
-CUDA/nethelloworld
-CUDA/pinmem
-CUDA/readseg
-CUDA/sumArray
-CUDA/suma0
-
-# output folder
-CUDA/output/
+# editor/cache
+.vscode/
+__pycache__/
