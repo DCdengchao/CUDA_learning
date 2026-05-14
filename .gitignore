@@ -1,0 +1,23 @@
+# build outputs
+*.o
+*.out
+*.exe
+*.so
+*.a
+
+# CUDA compiled binaries
+CUDA/cdim
+CUDA/cindex
+CUDA/ex
+CUDA/gl
+CUDA/hello
+CUDA/inall
+CUDA/mem
+CUDA/nethelloworld
+CUDA/pinmem
+CUDA/readseg
+CUDA/sumArray
+CUDA/suma0
+
+# output folder
+CUDA/output/
